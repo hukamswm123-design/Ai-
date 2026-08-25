@@ -1,0 +1,7 @@
+{
+  "name": "AI Fridge Chef",
+  "description": "AI-powered fridge chef that identifies ingredients from fridge photos and crafts personalized recipes with dietary filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
